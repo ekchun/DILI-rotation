@@ -1,0 +1,189 @@
+[
+    {
+        "input_dataset": {
+            "bucket": "public",
+            "dataset_hash": "93ce69de3534b29131c4f4f182a8bd46",
+            "dataset_key": "/home/remote/echun/DILI/training_data/cell_health_MT.csv",
+            "dataset_metadata": {},
+            "dataset_oid": null,
+            "datastore": false,
+            "external_export_parameters": {
+                "result_dir": "/mnt/scratch/user/echun/DILI/new_models/kfold/NucArea/all_models"
+            },
+            "feature_transform_type": "normalization",
+            "id_col": "compound_id",
+            "production": false,
+            "response_cols": [
+                "active_NucArea"
+            ],
+            "response_transform_type": "normalization",
+            "smiles_col": "base_rdkit_smiles",
+            "weight_transform_type": "balancing"
+        },
+        "label": "best",
+        "metrics_type": "training",
+        "model_uuid": "5092d2ea-1cbf-4713-9d8a-ee01a2a00951",
+        "prediction_results": {
+            "accuracy_score": 0.66,
+            "bal_accuracy": 0.7127039627039626,
+            "confusion_matrix": [
+                [
+                    [
+                        193,
+                        119
+                    ],
+                    [
+                        17,
+                        71
+                    ]
+                ]
+            ],
+            "cross_entropy": 0.5910250557259448,
+            "invalid_prediction_count": 0,
+            "invalid_prediction_fraction": 0.0,
+            "invalid_prediction_threshold": 0.01,
+            "kappa": 0.3004115226337448,
+            "matthews_cc": 0.3528887081218582,
+            "npv": 0.919047619047619,
+            "num_compounds": 401,
+            "prc_auc_score": 0.5662408023319152,
+            "precision": 0.3736842105263158,
+            "recall_score": 0.8068181818181818,
+            "roc_auc_score": 0.8294726107226107,
+            "roc_auc_std": 0.0,
+            "task_invalid_prediction_counts": [
+                0
+            ],
+            "task_invalid_prediction_fractions": [
+                0.0
+            ]
+        },
+        "subset": "train",
+        "time_run": 1788903950.8315566
+    },
+    {
+        "input_dataset": {
+            "bucket": "public",
+            "dataset_hash": "93ce69de3534b29131c4f4f182a8bd46",
+            "dataset_key": "/home/remote/echun/DILI/training_data/cell_health_MT.csv",
+            "dataset_metadata": {},
+            "dataset_oid": null,
+            "datastore": false,
+            "external_export_parameters": {
+                "result_dir": "/mnt/scratch/user/echun/DILI/new_models/kfold/NucArea/all_models"
+            },
+            "feature_transform_type": "normalization",
+            "id_col": "compound_id",
+            "production": false,
+            "response_cols": [
+                "active_NucArea"
+            ],
+            "response_transform_type": "normalization",
+            "smiles_col": "base_rdkit_smiles",
+            "weight_transform_type": "balancing"
+        },
+        "label": "best",
+        "metrics_type": "training",
+        "model_uuid": "5092d2ea-1cbf-4713-9d8a-ee01a2a00951",
+        "prediction_results": {
+            "accuracy_score": 0.7525,
+            "bal_accuracy": 0.7271270396270396,
+            "confusion_matrix": [
+                [
+                    [
+                        241,
+                        71
+                    ],
+                    [
+                        28,
+                        60
+                    ]
+                ]
+            ],
+            "cross_entropy": 0.516383629386446,
+            "invalid_prediction_count": 0,
+            "invalid_prediction_fraction": 0.0,
+            "invalid_prediction_threshold": 0.01,
+            "kappa": 0.386465047099653,
+            "matthews_cc": 0.40096427644833565,
+            "model_choice_score": 0.7271270396270396,
+            "npv": 0.895910780669145,
+            "num_compounds": 401,
+            "prc_auc_score": 0.5227917386364354,
+            "precision": 0.4580152671755725,
+            "recall_score": 0.6818181818181818,
+            "roc_auc_score": 0.7325895385144612,
+            "roc_auc_std": 0.07554338121715268,
+            "task_invalid_prediction_counts": [
+                0
+            ],
+            "task_invalid_prediction_fractions": [
+                0.0
+            ]
+        },
+        "subset": "valid",
+        "time_run": 1788903950.8315585
+    },
+    {
+        "input_dataset": {
+            "bucket": "public",
+            "dataset_hash": "93ce69de3534b29131c4f4f182a8bd46",
+            "dataset_key": "/home/remote/echun/DILI/training_data/cell_health_MT.csv",
+            "dataset_metadata": {},
+            "dataset_oid": null,
+            "datastore": false,
+            "external_export_parameters": {
+                "result_dir": "/mnt/scratch/user/echun/DILI/new_models/kfold/NucArea/all_models"
+            },
+            "feature_transform_type": "normalization",
+            "id_col": "compound_id",
+            "production": false,
+            "response_cols": [
+                "active_NucArea"
+            ],
+            "response_transform_type": "normalization",
+            "smiles_col": "base_rdkit_smiles",
+            "weight_transform_type": "balancing"
+        },
+        "label": "best",
+        "metrics_type": "training",
+        "model_uuid": "5092d2ea-1cbf-4713-9d8a-ee01a2a00951",
+        "prediction_results": {
+            "accuracy_score": 0.8148148148148148,
+            "bal_accuracy": 0.7318181818181818,
+            "confusion_matrix": [
+                [
+                    [
+                        19,
+                        3
+                    ],
+                    [
+                        2,
+                        3
+                    ]
+                ]
+            ],
+            "cross_entropy": 0.48016145444690606,
+            "invalid_prediction_count": 0,
+            "invalid_prediction_fraction": 0.0,
+            "invalid_prediction_threshold": 0.01,
+            "kappa": 0.4303797468354431,
+            "matthews_cc": 0.4332001127219817,
+            "npv": 0.9047619047619048,
+            "num_compounds": 27,
+            "prc_auc_score": 0.6276190476190476,
+            "precision": 0.5,
+            "recall_score": 0.6,
+            "roc_auc_score": 0.7727272727272727,
+            "roc_auc_std": 0.0,
+            "task_invalid_prediction_counts": [
+                0
+            ],
+            "task_invalid_prediction_fractions": [
+                0.0
+            ]
+        },
+        "subset": "test",
+        "time_run": 1788903950.8315587
+    }
+]

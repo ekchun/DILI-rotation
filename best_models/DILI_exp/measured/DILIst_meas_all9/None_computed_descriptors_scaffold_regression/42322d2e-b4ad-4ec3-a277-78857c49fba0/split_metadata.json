@@ -1,0 +1,29 @@
+{
+    "dataset_key": "/Users/echun/repos/DILI-rotation/measured/DILIst_meas_all9.csv",
+    "id_col": "compound_id",
+    "response_cols": [
+        "DILIst_Classification"
+    ],
+    "seed": 3686072658,
+    "smiles_col": "base_rdkit_smiles",
+    "splitting_metadata": {
+        "base_splitter": "scaffold",
+        "butina_cutoff": 0.6,
+        "cutoff_date": null,
+        "date_col": null,
+        "mtss_num_generations": 20,
+        "mtss_num_pop": 100,
+        "mtss_num_super_scaffolds": 40,
+        "mtss_response_distr_weight": 1.0,
+        "mtss_split_fraction_weight": 1.0,
+        "mtss_train_test_dist_weight": 1.0,
+        "mtss_train_valid_dist_weight": 1.0,
+        "num_folds": 5,
+        "previously_split": false,
+        "split_strategy": "k_fold_cv",
+        "split_test_frac": 0.15,
+        "split_uuid": "f3e5f54e-e0e5-482a-b62a-1e5a8827988b",
+        "split_valid_frac": 0.15,
+        "splitter": "scaffold"
+    }
+}

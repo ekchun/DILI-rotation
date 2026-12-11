@@ -1,0 +1,189 @@
+[
+    {
+        "input_dataset": {
+            "bucket": "public",
+            "dataset_hash": "4298ce1af35884dd009f1a9e61c2a9d5",
+            "dataset_key": "/home/remote/echun/DILI/training_data/DILI/DILIst_all_readouts.csv",
+            "dataset_metadata": {},
+            "dataset_oid": null,
+            "datastore": false,
+            "external_export_parameters": {
+                "result_dir": "/mnt/scratch/user/echun/DILI/new_models/chem/all_models"
+            },
+            "feature_transform_type": "normalization",
+            "id_col": "compound_id",
+            "production": false,
+            "response_cols": [
+                "DILIst_Classification"
+            ],
+            "response_transform_type": "normalization",
+            "smiles_col": "base_rdkit_smiles",
+            "weight_transform_type": "balancing"
+        },
+        "label": "best",
+        "metrics_type": "training",
+        "model_uuid": "297d16c1-d6c5-40fb-a643-d5763e2a2779",
+        "prediction_results": {
+            "accuracy_score": 0.9575098814229249,
+            "bal_accuracy": 0.9624794978357114,
+            "confusion_matrix": [
+                [
+                    [
+                        387,
+                        6
+                    ],
+                    [
+                        37,
+                        582
+                    ]
+                ]
+            ],
+            "cross_entropy": 0.3347051063305609,
+            "invalid_prediction_count": 0,
+            "invalid_prediction_fraction": 0.0,
+            "invalid_prediction_threshold": 0.01,
+            "kappa": 0.9118288284637517,
+            "matthews_cc": 0.9136765714179234,
+            "npv": 0.9127358490566038,
+            "num_compounds": 1012,
+            "prc_auc_score": 0.99684773651455,
+            "precision": 0.9897959183673469,
+            "recall_score": 0.9402261712439418,
+            "roc_auc_score": 0.9932854976387377,
+            "roc_auc_std": 0.001803414469892627,
+            "task_invalid_prediction_counts": [
+                0
+            ],
+            "task_invalid_prediction_fractions": [
+                0.0
+            ]
+        },
+        "subset": "train",
+        "time_run": 1791589453.8276765
+    },
+    {
+        "input_dataset": {
+            "bucket": "public",
+            "dataset_hash": "4298ce1af35884dd009f1a9e61c2a9d5",
+            "dataset_key": "/home/remote/echun/DILI/training_data/DILI/DILIst_all_readouts.csv",
+            "dataset_metadata": {},
+            "dataset_oid": null,
+            "datastore": false,
+            "external_export_parameters": {
+                "result_dir": "/mnt/scratch/user/echun/DILI/new_models/chem/all_models"
+            },
+            "feature_transform_type": "normalization",
+            "id_col": "compound_id",
+            "production": false,
+            "response_cols": [
+                "DILIst_Classification"
+            ],
+            "response_transform_type": "normalization",
+            "smiles_col": "base_rdkit_smiles",
+            "weight_transform_type": "balancing"
+        },
+        "label": "best",
+        "metrics_type": "training",
+        "model_uuid": "297d16c1-d6c5-40fb-a643-d5763e2a2779",
+        "prediction_results": {
+            "accuracy_score": 0.6551383399209486,
+            "bal_accuracy": 0.6312302942857025,
+            "confusion_matrix": [
+                [
+                    [
+                        206,
+                        187
+                    ],
+                    [
+                        162,
+                        457
+                    ]
+                ]
+            ],
+            "cross_entropy": 0.6283872760064544,
+            "invalid_prediction_count": 0,
+            "invalid_prediction_fraction": 0.0,
+            "invalid_prediction_threshold": 0.01,
+            "kappa": 0.26554428926726614,
+            "matthews_cc": 0.2659125624432256,
+            "model_choice_score": 0.6312302942857025,
+            "npv": 0.5597826086956522,
+            "num_compounds": 1012,
+            "prc_auc_score": 0.7565442917045095,
+            "precision": 0.7096273291925466,
+            "recall_score": 0.7382875605815832,
+            "roc_auc_score": 0.6952995392530535,
+            "roc_auc_std": 0.041638441285757,
+            "task_invalid_prediction_counts": [
+                0
+            ],
+            "task_invalid_prediction_fractions": [
+                0.0
+            ]
+        },
+        "subset": "valid",
+        "time_run": 1791589453.8276782
+    },
+    {
+        "input_dataset": {
+            "bucket": "public",
+            "dataset_hash": "4298ce1af35884dd009f1a9e61c2a9d5",
+            "dataset_key": "/home/remote/echun/DILI/training_data/DILI/DILIst_all_readouts.csv",
+            "dataset_metadata": {},
+            "dataset_oid": null,
+            "datastore": false,
+            "external_export_parameters": {
+                "result_dir": "/mnt/scratch/user/echun/DILI/new_models/chem/all_models"
+            },
+            "feature_transform_type": "normalization",
+            "id_col": "compound_id",
+            "production": false,
+            "response_cols": [
+                "DILIst_Classification"
+            ],
+            "response_transform_type": "normalization",
+            "smiles_col": "base_rdkit_smiles",
+            "weight_transform_type": "balancing"
+        },
+        "label": "best",
+        "metrics_type": "training",
+        "model_uuid": "297d16c1-d6c5-40fb-a643-d5763e2a2779",
+        "prediction_results": {
+            "accuracy_score": 0.7206703910614525,
+            "bal_accuracy": 0.7038196218702095,
+            "confusion_matrix": [
+                [
+                    [
+                        45,
+                        31
+                    ],
+                    [
+                        19,
+                        84
+                    ]
+                ]
+            ],
+            "cross_entropy": 0.6133180684193967,
+            "invalid_prediction_count": 0,
+            "invalid_prediction_fraction": 0.0,
+            "invalid_prediction_threshold": 0.01,
+            "kappa": 0.4162535872684582,
+            "matthews_cc": 0.4203997881765275,
+            "npv": 0.703125,
+            "num_compounds": 179,
+            "prc_auc_score": 0.6921215400736369,
+            "precision": 0.7304347826086957,
+            "recall_score": 0.8155339805825242,
+            "roc_auc_score": 0.6976239141543178,
+            "roc_auc_std": 0.0,
+            "task_invalid_prediction_counts": [
+                0
+            ],
+            "task_invalid_prediction_fractions": [
+                0.0
+            ]
+        },
+        "subset": "test",
+        "time_run": 1791589453.8276784
+    }
+]

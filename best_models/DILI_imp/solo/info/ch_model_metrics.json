@@ -1,0 +1,189 @@
+[
+    {
+        "input_dataset": {
+            "bucket": "public",
+            "dataset_hash": "0e7cb7ad88d86dac5df7f57e1724c6e7",
+            "dataset_key": "/home/remote/echun/DILI/training_data/DILI/DILIst_ch_only.csv",
+            "dataset_metadata": {},
+            "dataset_oid": null,
+            "datastore": false,
+            "external_export_parameters": {
+                "result_dir": "/mnt/scratch/user/echun/DILI/new_models/ch_only/all_models"
+            },
+            "feature_transform_type": "normalization",
+            "id_col": "compound_id",
+            "production": false,
+            "response_cols": [
+                "DILIst_Classification"
+            ],
+            "response_transform_type": "normalization",
+            "smiles_col": "base_rdkit_smiles",
+            "weight_transform_type": "balancing"
+        },
+        "label": "best",
+        "metrics_type": "training",
+        "model_uuid": "d9813b90-42a6-40d1-8782-610a4c14b4a7",
+        "prediction_results": {
+            "accuracy_score": 0.607707509881423,
+            "bal_accuracy": 0.5594778576625683,
+            "confusion_matrix": [
+                [
+                    [
+                        135,
+                        258
+                    ],
+                    [
+                        139,
+                        480
+                    ]
+                ]
+            ],
+            "cross_entropy": 0.676269898082526,
+            "invalid_prediction_count": 0,
+            "invalid_prediction_fraction": 0.0,
+            "invalid_prediction_threshold": 0.01,
+            "kappa": 0.1259159342093813,
+            "matthews_cc": 0.13047384177575888,
+            "npv": 0.4927007299270073,
+            "num_compounds": 1012,
+            "prc_auc_score": 0.6968776810016482,
+            "precision": 0.6504065040650406,
+            "recall_score": 0.7754442649434572,
+            "roc_auc_score": 0.6002047133396639,
+            "roc_auc_std": 0.0,
+            "task_invalid_prediction_counts": [
+                0
+            ],
+            "task_invalid_prediction_fractions": [
+                0.0
+            ]
+        },
+        "subset": "train",
+        "time_run": 1791582868.0308683
+    },
+    {
+        "input_dataset": {
+            "bucket": "public",
+            "dataset_hash": "0e7cb7ad88d86dac5df7f57e1724c6e7",
+            "dataset_key": "/home/remote/echun/DILI/training_data/DILI/DILIst_ch_only.csv",
+            "dataset_metadata": {},
+            "dataset_oid": null,
+            "datastore": false,
+            "external_export_parameters": {
+                "result_dir": "/mnt/scratch/user/echun/DILI/new_models/ch_only/all_models"
+            },
+            "feature_transform_type": "normalization",
+            "id_col": "compound_id",
+            "production": false,
+            "response_cols": [
+                "DILIst_Classification"
+            ],
+            "response_transform_type": "normalization",
+            "smiles_col": "base_rdkit_smiles",
+            "weight_transform_type": "balancing"
+        },
+        "label": "best",
+        "metrics_type": "training",
+        "model_uuid": "d9813b90-42a6-40d1-8782-610a4c14b4a7",
+        "prediction_results": {
+            "accuracy_score": 0.6096837944664032,
+            "bal_accuracy": 0.6070798751988555,
+            "confusion_matrix": [
+                [
+                    [
+                        234,
+                        159
+                    ],
+                    [
+                        236,
+                        383
+                    ]
+                ]
+            ],
+            "cross_entropy": 0.6820059910253228,
+            "invalid_prediction_count": 0,
+            "invalid_prediction_fraction": 0.0,
+            "invalid_prediction_threshold": 0.01,
+            "kappa": 0.20676435102870205,
+            "matthews_cc": 0.20928151930573638,
+            "model_choice_score": 0.6070798751988555,
+            "npv": 0.4978723404255319,
+            "num_compounds": 1012,
+            "prc_auc_score": 0.6927326990598348,
+            "precision": 0.7066420664206642,
+            "recall_score": 0.6187399030694669,
+            "roc_auc_score": 0.5733613898911882,
+            "roc_auc_std": 0.044033334373123255,
+            "task_invalid_prediction_counts": [
+                0
+            ],
+            "task_invalid_prediction_fractions": [
+                0.0
+            ]
+        },
+        "subset": "valid",
+        "time_run": 1791582868.0308695
+    },
+    {
+        "input_dataset": {
+            "bucket": "public",
+            "dataset_hash": "0e7cb7ad88d86dac5df7f57e1724c6e7",
+            "dataset_key": "/home/remote/echun/DILI/training_data/DILI/DILIst_ch_only.csv",
+            "dataset_metadata": {},
+            "dataset_oid": null,
+            "datastore": false,
+            "external_export_parameters": {
+                "result_dir": "/mnt/scratch/user/echun/DILI/new_models/ch_only/all_models"
+            },
+            "feature_transform_type": "normalization",
+            "id_col": "compound_id",
+            "production": false,
+            "response_cols": [
+                "DILIst_Classification"
+            ],
+            "response_transform_type": "normalization",
+            "smiles_col": "base_rdkit_smiles",
+            "weight_transform_type": "balancing"
+        },
+        "label": "best",
+        "metrics_type": "training",
+        "model_uuid": "d9813b90-42a6-40d1-8782-610a4c14b4a7",
+        "prediction_results": {
+            "accuracy_score": 0.6033519553072626,
+            "bal_accuracy": 0.5760091977516607,
+            "confusion_matrix": [
+                [
+                    [
+                        30,
+                        46
+                    ],
+                    [
+                        25,
+                        78
+                    ]
+                ]
+            ],
+            "cross_entropy": 0.6738478711246855,
+            "invalid_prediction_count": 0,
+            "invalid_prediction_fraction": 0.0,
+            "invalid_prediction_threshold": 0.01,
+            "kappa": 0.1577307972695341,
+            "matthews_cc": 0.1628656007494248,
+            "npv": 0.5454545454545454,
+            "num_compounds": 179,
+            "prc_auc_score": 0.6803028926250394,
+            "precision": 0.6290322580645161,
+            "recall_score": 0.7572815533980582,
+            "roc_auc_score": 0.6486969851814002,
+            "roc_auc_std": 0.0,
+            "task_invalid_prediction_counts": [
+                0
+            ],
+            "task_invalid_prediction_fractions": [
+                0.0
+            ]
+        },
+        "subset": "test",
+        "time_run": 1791582868.03087
+    }
+]

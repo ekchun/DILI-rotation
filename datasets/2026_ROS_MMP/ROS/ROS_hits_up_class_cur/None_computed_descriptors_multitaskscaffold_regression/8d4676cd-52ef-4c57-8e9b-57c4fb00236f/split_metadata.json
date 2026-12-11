@@ -1,0 +1,29 @@
+{
+    "dataset_key": "/Users/echun/repos/DILI-rotation/datasets_ST/2026/ROS/ROS_hits_up_class_cur.csv",
+    "id_col": "compound_id",
+    "response_cols": [
+        "active"
+    ],
+    "seed": 2294552751,
+    "smiles_col": "base_rdkit_smiles",
+    "splitting_metadata": {
+        "base_splitter": "scaffold",
+        "butina_cutoff": 0.6,
+        "cutoff_date": null,
+        "date_col": null,
+        "mtss_num_generations": 20,
+        "mtss_num_pop": 100,
+        "mtss_num_super_scaffolds": 40,
+        "mtss_response_distr_weight": 1.0,
+        "mtss_split_fraction_weight": 1.0,
+        "mtss_train_test_dist_weight": 1.0,
+        "mtss_train_valid_dist_weight": 1.0,
+        "num_folds": 5,
+        "previously_split": false,
+        "split_strategy": "k_fold_cv",
+        "split_test_frac": 0.1,
+        "split_uuid": "69a45fee-6b61-4874-b6c9-4d5afadbdcc4",
+        "split_valid_frac": 0.1,
+        "splitter": "multitaskscaffold"
+    }
+}

@@ -1,0 +1,835 @@
+{
+    "descriptor_specific": {
+        "descriptor_bucket": "public",
+        "descriptor_key": null,
+        "descriptor_type": "moe"
+    },
+    "model_parameters": {
+        "ampl_version": "1.8.0",
+        "class_number": 2,
+        "featurizer": "computed_descriptors",
+        "hyperparam_uuid": null,
+        "max_invalid_pred_frac": 0.01,
+        "model_bucket": "public",
+        "model_choice_score_type": "bal_accuracy",
+        "model_type": "NN",
+        "num_model_tasks": 7,
+        "prediction_type": "classification",
+        "sampling_k_neighbors": 5,
+        "sampling_ratio": "auto",
+        "save_results": false,
+        "system": "LC",
+        "time_generated": 1788907843.47541,
+        "transformer_bucket": "",
+        "transformer_key": "/mnt/scratch/user/echun/DILI/new_models/kfold/MT/all_models/cell_health_MT/NN_computed_descriptors_multitaskscaffold_classification/23fafe36-fd60-42dd-8ec1-96cd63680b15/transformers.pkl",
+        "transformer_oid": "",
+        "transformers": true,
+        "uncertainty": false
+    },
+    "model_uuid": "23fafe36-fd60-42dd-8ec1-96cd63680b15",
+    "nn_specific": {
+        "batch_size": 50,
+        "best_epoch": 24,
+        "bias_init_consts": [
+            1.0,
+            1.0
+        ],
+        "dropouts": [
+            0.10298395555587148,
+            0.27401937826834394
+        ],
+        "layer_sizes": [
+            71,
+            249
+        ],
+        "learning_rate": 0.0007,
+        "max_epochs": 500,
+        "optimizer_type": "adam",
+        "weight_decay_penalty": 0.006084570101430874,
+        "weight_decay_penalty_type": "l1",
+        "weight_init_stddevs": [
+            0.02,
+            0.02
+        ]
+    },
+    "seed": 2393433128,
+    "splitting_parameters": {
+        "base_splitter": "scaffold",
+        "butina_cutoff": 0.6,
+        "cutoff_date": null,
+        "date_col": null,
+        "mtss_num_generations": 20,
+        "mtss_num_pop": 100,
+        "mtss_num_super_scaffolds": 40,
+        "mtss_response_distr_weight": 1.0,
+        "mtss_split_fraction_weight": 1.0,
+        "mtss_train_test_dist_weight": 1.0,
+        "mtss_train_valid_dist_weight": 1.0,
+        "num_folds": 5,
+        "previously_split": true,
+        "split_strategy": "k_fold_cv",
+        "split_test_frac": 0.1,
+        "split_uuid": "b7601b52-2146-420d-909d-bf21a8a54b90",
+        "split_valid_frac": 0.1,
+        "splitter": "multitaskscaffold"
+    },
+    "time_built": 1788907843.4764526,
+    "training_dataset": {
+        "bucket": "public",
+        "dataset_hash": "93ce69de3534b29131c4f4f182a8bd46",
+        "dataset_key": "/home/remote/echun/DILI/training_data/cell_health_MT.csv",
+        "dataset_metadata": {},
+        "dataset_oid": null,
+        "datastore": false,
+        "external_export_parameters": {
+            "result_dir": "/mnt/scratch/user/echun/DILI/new_models/kfold/MT/all_models"
+        },
+        "feature_transform_type": "normalization",
+        "id_col": "compound_id",
+        "production": false,
+        "response_cols": [
+            "active_MMP",
+            "active_CellCount",
+            "active_MitoStruct",
+            "active_ROS",
+            "active_GSH",
+            "active_NucMask",
+            "active_NucArea"
+        ],
+        "response_transform_type": "normalization",
+        "smiles_col": "base_rdkit_smiles",
+        "weight_transform_type": "balancing"
+    },
+    "training_metrics": [
+        {
+            "input_dataset": {
+                "bucket": "public",
+                "dataset_hash": "93ce69de3534b29131c4f4f182a8bd46",
+                "dataset_key": "/home/remote/echun/DILI/training_data/cell_health_MT.csv",
+                "dataset_metadata": {},
+                "dataset_oid": null,
+                "datastore": false,
+                "external_export_parameters": {
+                    "result_dir": "/mnt/scratch/user/echun/DILI/new_models/kfold/MT/all_models"
+                },
+                "feature_transform_type": "normalization",
+                "id_col": "compound_id",
+                "production": false,
+                "response_cols": [
+                    "active_MMP",
+                    "active_CellCount",
+                    "active_MitoStruct",
+                    "active_ROS",
+                    "active_GSH",
+                    "active_NucMask",
+                    "active_NucArea"
+                ],
+                "response_transform_type": "normalization",
+                "smiles_col": "base_rdkit_smiles",
+                "weight_transform_type": "balancing"
+            },
+            "label": "best",
+            "metrics_type": "training",
+            "model_uuid": "23fafe36-fd60-42dd-8ec1-96cd63680b15",
+            "prediction_results": {
+                "accuracy_score": 0.5858076094759512,
+                "bal_accuracy": 0.6908241114560847,
+                "confusion_matrix": [
+                    [
+                        [
+                            133,
+                            169
+                        ],
+                        [
+                            10,
+                            88
+                        ]
+                    ],
+                    [
+                        [
+                            130,
+                            165
+                        ],
+                        [
+                            20,
+                            85
+                        ]
+                    ],
+                    [
+                        [
+                            147,
+                            183
+                        ],
+                        [
+                            9,
+                            61
+                        ]
+                    ],
+                    [
+                        [
+                            176,
+                            136
+                        ],
+                        [
+                            11,
+                            75
+                        ]
+                    ],
+                    [
+                        [
+                            166,
+                            152
+                        ],
+                        [
+                            9,
+                            73
+                        ]
+                    ],
+                    [
+                        [
+                            177,
+                            139
+                        ],
+                        [
+                            7,
+                            77
+                        ]
+                    ],
+                    [
+                        [
+                            173,
+                            139
+                        ],
+                        [
+                            10,
+                            78
+                        ]
+                    ]
+                ],
+                "cross_entropy": 0.6936469627328066,
+                "invalid_prediction_count": 0,
+                "invalid_prediction_fraction": 0.0,
+                "invalid_prediction_threshold": 0.01,
+                "kappa": 0.2398776726291054,
+                "matthews_cc": 0.3184721613648472,
+                "npv": 0.933729128742845,
+                "num_compounds": 401,
+                "prc_auc_score": 0.5224455285342303,
+                "precision": 0.3326050884089876,
+                "recall_score": 0.8777541133358561,
+                "roc_auc_score": 0.7948563678454583,
+                "roc_auc_std": 0.0,
+                "task_accuracies": [
+                    0.5525,
+                    0.5375,
+                    0.52,
+                    0.6306532663316583,
+                    0.5975,
+                    0.635,
+                    0.6275
+                ],
+                "task_bal_accuracies": [
+                    0.6691782673334234,
+                    0.6251008878127522,
+                    0.6584415584415584,
+                    0.718097793679189,
+                    0.7061282405276883,
+                    0.7383966244725738,
+                    0.720425407925408
+                ],
+                "task_cross_entropies": [
+                    0.7335143243082713,
+                    0.7163983411511885,
+                    0.7761772734930577,
+                    0.6347659651794152,
+                    0.7008746635573752,
+                    0.6413161636556662,
+                    0.6524820077846718
+                ],
+                "task_invalid_prediction_counts": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "task_invalid_prediction_fractions": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "task_kappas": [
+                    0.21857947352337714,
+                    0.17318435754189943,
+                    0.16010498687664054,
+                    0.2857631174158264,
+                    0.2502910360884749,
+                    0.3023700305810396,
+                    0.28885070637647947
+                ],
+                "task_matthews_ccs": [
+                    0.3036382623106533,
+                    0.22739473820342515,
+                    0.24685838235527052,
+                    0.3597044077130015,
+                    0.33548854389052596,
+                    0.38965252487717944,
+                    0.36656827020387456
+                ],
+                "task_npvs": [
+                    0.9300699300699301,
+                    0.8666666666666667,
+                    0.9423076923076923,
+                    0.9411764705882353,
+                    0.9485714285714286,
+                    0.9619565217391305,
+                    0.9453551912568307
+                ],
+                "task_prc_auc_scores": [
+                    0.5245765438785367,
+                    0.5083222375944233,
+                    0.36126941743326124,
+                    0.5370245393356774,
+                    0.5579329485071055,
+                    0.5949649191791276,
+                    0.5730280938114803
+                ],
+                "task_precisions": [
+                    0.3424124513618677,
+                    0.34,
+                    0.25,
+                    0.35545023696682465,
+                    0.3244444444444444,
+                    0.35648148148148145,
+                    0.35944700460829493
+                ],
+                "task_recalls": [
+                    0.8979591836734694,
+                    0.8095238095238095,
+                    0.8714285714285714,
+                    0.872093023255814,
+                    0.8902439024390244,
+                    0.9166666666666666,
+                    0.8863636363636364
+                ],
+                "task_roc_auc_scores": [
+                    0.7520610893363968,
+                    0.7235512510088782,
+                    0.751038961038961,
+                    0.8303890876565295,
+                    0.8311090658076392,
+                    0.8530741410488246,
+                    0.822770979020979
+                ],
+                "task_roc_auc_stds": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "subset": "train",
+            "time_run": 1788907843.575908
+        },
+        {
+            "input_dataset": {
+                "bucket": "public",
+                "dataset_hash": "93ce69de3534b29131c4f4f182a8bd46",
+                "dataset_key": "/home/remote/echun/DILI/training_data/cell_health_MT.csv",
+                "dataset_metadata": {},
+                "dataset_oid": null,
+                "datastore": false,
+                "external_export_parameters": {
+                    "result_dir": "/mnt/scratch/user/echun/DILI/new_models/kfold/MT/all_models"
+                },
+                "feature_transform_type": "normalization",
+                "id_col": "compound_id",
+                "production": false,
+                "response_cols": [
+                    "active_MMP",
+                    "active_CellCount",
+                    "active_MitoStruct",
+                    "active_ROS",
+                    "active_GSH",
+                    "active_NucMask",
+                    "active_NucArea"
+                ],
+                "response_transform_type": "normalization",
+                "smiles_col": "base_rdkit_smiles",
+                "weight_transform_type": "balancing"
+            },
+            "label": "best",
+            "metrics_type": "training",
+            "model_uuid": "23fafe36-fd60-42dd-8ec1-96cd63680b15",
+            "prediction_results": {
+                "accuracy_score": 0.7048115577889448,
+                "bal_accuracy": 0.6895871217272551,
+                "confusion_matrix": [
+                    [
+                        [
+                            193,
+                            109
+                        ],
+                        [
+                            32,
+                            66
+                        ]
+                    ],
+                    [
+                        [
+                            186,
+                            109
+                        ],
+                        [
+                            36,
+                            69
+                        ]
+                    ],
+                    [
+                        [
+                            230,
+                            100
+                        ],
+                        [
+                            28,
+                            42
+                        ]
+                    ],
+                    [
+                        [
+                            232,
+                            80
+                        ],
+                        [
+                            25,
+                            61
+                        ]
+                    ],
+                    [
+                        [
+                            244,
+                            74
+                        ],
+                        [
+                            26,
+                            56
+                        ]
+                    ],
+                    [
+                        [
+                            241,
+                            75
+                        ],
+                        [
+                            23,
+                            61
+                        ]
+                    ],
+                    [
+                        [
+                            238,
+                            74
+                        ],
+                        [
+                            35,
+                            53
+                        ]
+                    ]
+                ],
+                "cross_entropy": 0.5714521403657903,
+                "invalid_prediction_count": 0,
+                "invalid_prediction_fraction": 0.0,
+                "invalid_prediction_threshold": 0.01,
+                "kappa": 0.30632497184692237,
+                "matthews_cc": 0.3263483862805927,
+                "model_choice_score": 0.6895871217272551,
+                "npv": 0.8825985118026561,
+                "num_compounds": 401,
+                "prc_auc_score": 0.4208196506419154,
+                "precision": 0.39854336358902387,
+                "recall_score": 0.6644720861729787,
+                "roc_auc_score": 0.7304962869066783,
+                "roc_auc_std": 0.08878619564182859,
+                "task_accuracies": [
+                    0.6475,
+                    0.6375,
+                    0.68,
+                    0.7361809045226131,
+                    0.75,
+                    0.755,
+                    0.7275
+                ],
+                "task_bal_accuracies": [
+                    0.6562711177186107,
+                    0.6438256658595642,
+                    0.6484848484848484,
+                    0.7264460345855694,
+                    0.7251112133762847,
+                    0.7444243520192887,
+                    0.68254662004662
+                ],
+                "task_cross_entropies": [
+                    0.6217357712210275,
+                    0.635905599244989,
+                    0.5926524060196127,
+                    0.5449734090401479,
+                    0.5409392887660707,
+                    0.5326506412479479,
+                    0.5313078670207364
+                ],
+                "task_invalid_prediction_counts": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "task_invalid_prediction_fractions": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "task_kappas": [
+                    0.24699599465954603,
+                    0.23503033500395676,
+                    0.21133703019100436,
+                    0.3677187036644779,
+                    0.3698802772526779,
+                    0.39833005893909623,
+                    0.3149824032176973
+                ],
+                "task_matthews_ccs": [
+                    0.27096608715561915,
+                    0.25467455626485563,
+                    0.23581102204062823,
+                    0.3897132037448133,
+                    0.388055687036613,
+                    0.4203259806681445,
+                    0.3248921670534754
+                ],
+                "task_npvs": [
+                    0.8577777777777778,
+                    0.8378378378378378,
+                    0.8914728682170543,
+                    0.9027237354085603,
+                    0.9037037037037037,
+                    0.9128787878787878,
+                    0.8717948717948718
+                ],
+                "task_prc_auc_scores": [
+                    0.4261505227317163,
+                    0.41887592447982797,
+                    0.2961036455870272,
+                    0.43677986685240067,
+                    0.445830419476983,
+                    0.4600015474460655,
+                    0.46199562791938736
+                ],
+                "task_precisions": [
+                    0.37714285714285717,
+                    0.38764044943820225,
+                    0.29577464788732394,
+                    0.4326241134751773,
+                    0.4307692307692308,
+                    0.4485294117647059,
+                    0.41732283464566927
+                ],
+                "task_recalls": [
+                    0.673469387755102,
+                    0.6571428571428571,
+                    0.6,
+                    0.7093023255813954,
+                    0.6829268292682927,
+                    0.7261904761904762,
+                    0.6022727272727273
+                ],
+                "task_roc_auc_scores": [
+                    0.6743774946998335,
+                    0.627133175383089,
+                    0.6609339639361217,
+                    0.7899110061478483,
+                    0.7858037469001016,
+                    0.80696405607435,
+                    0.7683505652054039
+                ],
+                "task_roc_auc_stds": [
+                    0.09356954068978168,
+                    0.1618404474853366,
+                    0.06564981692771778,
+                    0.05800173841124664,
+                    0.07557514579493031,
+                    0.061024924755647775,
+                    0.055889052093999136
+                ]
+            },
+            "subset": "valid",
+            "time_run": 1788907843.57591
+        },
+        {
+            "input_dataset": {
+                "bucket": "public",
+                "dataset_hash": "93ce69de3534b29131c4f4f182a8bd46",
+                "dataset_key": "/home/remote/echun/DILI/training_data/cell_health_MT.csv",
+                "dataset_metadata": {},
+                "dataset_oid": null,
+                "datastore": false,
+                "external_export_parameters": {
+                    "result_dir": "/mnt/scratch/user/echun/DILI/new_models/kfold/MT/all_models"
+                },
+                "feature_transform_type": "normalization",
+                "id_col": "compound_id",
+                "production": false,
+                "response_cols": [
+                    "active_MMP",
+                    "active_CellCount",
+                    "active_MitoStruct",
+                    "active_ROS",
+                    "active_GSH",
+                    "active_NucMask",
+                    "active_NucArea"
+                ],
+                "response_transform_type": "normalization",
+                "smiles_col": "base_rdkit_smiles",
+                "weight_transform_type": "balancing"
+            },
+            "label": "best",
+            "metrics_type": "training",
+            "model_uuid": "23fafe36-fd60-42dd-8ec1-96cd63680b15",
+            "prediction_results": {
+                "accuracy_score": 0.8253968253968255,
+                "bal_accuracy": 0.8425018821757954,
+                "confusion_matrix": [
+                    [
+                        [
+                            19,
+                            3
+                        ],
+                        [
+                            1,
+                            4
+                        ]
+                    ],
+                    [
+                        [
+                            19,
+                            5
+                        ],
+                        [
+                            1,
+                            2
+                        ]
+                    ],
+                    [
+                        [
+                            20,
+                            5
+                        ],
+                        [
+                            0,
+                            2
+                        ]
+                    ],
+                    [
+                        [
+                            20,
+                            4
+                        ],
+                        [
+                            0,
+                            3
+                        ]
+                    ],
+                    [
+                        [
+                            19,
+                            4
+                        ],
+                        [
+                            1,
+                            3
+                        ]
+                    ],
+                    [
+                        [
+                            20,
+                            5
+                        ],
+                        [
+                            0,
+                            2
+                        ]
+                    ],
+                    [
+                        [
+                            19,
+                            3
+                        ],
+                        [
+                            1,
+                            4
+                        ]
+                    ]
+                ],
+                "cross_entropy": 0.4507869028024208,
+                "invalid_prediction_count": 0,
+                "invalid_prediction_fraction": 0.0,
+                "invalid_prediction_threshold": 0.01,
+                "kappa": 0.44991654918638607,
+                "matthews_cc": 0.5037125320488586,
+                "npv": 0.9714285714285714,
+                "num_compounds": 27,
+                "prc_auc_score": 0.373800247371676,
+                "precision": 0.4081632653061224,
+                "recall_score": 0.8595238095238095,
+                "roc_auc_score": 0.790089089654307,
+                "roc_auc_std": 0.0,
+                "task_accuracies": [
+                    0.8518518518518519,
+                    0.7777777777777778,
+                    0.8148148148148148,
+                    0.8518518518518519,
+                    0.8148148148148148,
+                    0.8148148148148148,
+                    0.8518518518518519
+                ],
+                "task_bal_accuracies": [
+                    0.8318181818181818,
+                    0.7291666666666666,
+                    0.9,
+                    0.9166666666666667,
+                    0.7880434782608696,
+                    0.9,
+                    0.8318181818181818
+                ],
+                "task_cross_entropies": [
+                    0.501992230870346,
+                    0.5534431629614485,
+                    0.4655900341751312,
+                    0.34114438284629583,
+                    0.4910959698288764,
+                    0.3886507843537477,
+                    0.4135917545810994
+                ],
+                "task_invalid_prediction_counts": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "task_invalid_prediction_fractions": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "task_kappas": [
+                    0.5748031496062992,
+                    0.2894736842105263,
+                    0.37209302325581406,
+                    0.5263157894736843,
+                    0.43983402489626555,
+                    0.37209302325581406,
+                    0.5748031496062992
+                ],
+                "task_matthews_ccs": [
+                    0.5882507637385276,
+                    0.3286878675669583,
+                    0.47809144373375745,
+                    0.5976143046671969,
+                    0.4670011371632849,
+                    0.47809144373375745,
+                    0.5882507637385276
+                ],
+                "task_npvs": [
+                    0.95,
+                    0.95,
+                    1.0,
+                    1.0,
+                    0.95,
+                    1.0,
+                    0.95
+                ],
+                "task_prc_auc_scores": [
+                    0.43974025974025976,
+                    0.22323232323232323,
+                    0.41666666666666663,
+                    0.4666666666666667,
+                    0.3537878787878788,
+                    0.26666666666666666,
+                    0.4498412698412698
+                ],
+                "task_precisions": [
+                    0.5714285714285714,
+                    0.2857142857142857,
+                    0.2857142857142857,
+                    0.42857142857142855,
+                    0.42857142857142855,
+                    0.2857142857142857,
+                    0.5714285714285714
+                ],
+                "task_recalls": [
+                    0.8,
+                    0.6666666666666666,
+                    1.0,
+                    1.0,
+                    0.75,
+                    1.0,
+                    0.8
+                ],
+                "task_roc_auc_scores": [
+                    0.7545454545454546,
+                    0.625,
+                    0.8999999999999999,
+                    0.9027777777777778,
+                    0.7173913043478262,
+                    0.84,
+                    0.790909090909091
+                ],
+                "task_roc_auc_stds": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            },
+            "subset": "test",
+            "time_run": 1788907843.5759103
+        }
+    ],
+    "transformer_specific": {
+        "imputer_strategy": "mean",
+        "powertransformer_method": "yeo-johnson",
+        "powertransformer_standardize": true,
+        "robustscaler_quartile_range": [
+            25.0,
+            75.0
+        ],
+        "robustscaler_unit_variance": false,
+        "robustscaler_with_centering": true,
+        "robustscaler_with_scaling": true
+    }
+}

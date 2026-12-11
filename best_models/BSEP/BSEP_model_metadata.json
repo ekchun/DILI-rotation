@@ -1,0 +1,284 @@
+{
+    "descriptor_specific": {
+        "descriptor_bucket": "public",
+        "descriptor_key": null,
+        "descriptor_type": "mordred_filtered"
+    },
+    "model_parameters": {
+        "ampl_version": "1.8.0",
+        "class_number": 2,
+        "featurizer": "computed_descriptors",
+        "hyperparam_uuid": null,
+        "max_invalid_pred_frac": 0.01,
+        "model_bucket": "public",
+        "model_choice_score_type": "bal_accuracy",
+        "model_type": "xgboost",
+        "num_model_tasks": 1,
+        "prediction_type": "classification",
+        "sampling_k_neighbors": 5,
+        "sampling_ratio": "auto",
+        "save_results": false,
+        "system": "LC",
+        "time_generated": 1789175427.9723682,
+        "transformer_bucket": "",
+        "transformer_key": "/mnt/scratch/user/echun/DILI/new_models/BSEP/all_models/transporters_pIC50_add_valid/xgboost_computed_descriptors_scaffold_classification/3db82b47-ee82-4c36-b458-118c980d3d1f/transformers.pkl",
+        "transformer_oid": "",
+        "transformers": true,
+        "uncertainty": false
+    },
+    "model_uuid": "3db82b47-ee82-4c36-b458-118c980d3d1f",
+    "seed": 4226419263,
+    "splitting_parameters": {
+        "base_splitter": "scaffold",
+        "butina_cutoff": 0.6,
+        "cutoff_date": null,
+        "date_col": null,
+        "mtss_num_generations": 20,
+        "mtss_num_pop": 100,
+        "mtss_num_super_scaffolds": 40,
+        "mtss_response_distr_weight": 1.0,
+        "mtss_split_fraction_weight": 1.0,
+        "mtss_train_test_dist_weight": 1.0,
+        "mtss_train_valid_dist_weight": 1.0,
+        "num_folds": 5,
+        "previously_split": true,
+        "split_strategy": "k_fold_cv",
+        "split_test_frac": 0.1,
+        "split_uuid": "373fcdc5-b5d8-4c1a-b47e-849835e055bc",
+        "split_valid_frac": 0.1,
+        "splitter": "scaffold"
+    },
+    "time_built": 1789175427.9738736,
+    "training_dataset": {
+        "bucket": "public",
+        "dataset_hash": "9863bda8628ff484fcc58163ff67aa11",
+        "dataset_key": "/home/remote/echun/DILI/training_data/transporter/transporters_pIC50_add_valid.csv",
+        "dataset_metadata": {},
+        "dataset_oid": null,
+        "datastore": false,
+        "external_export_parameters": {
+            "result_dir": "/mnt/scratch/user/echun/DILI/new_models/BSEP/all_models"
+        },
+        "feature_transform_type": "normalization",
+        "id_col": "compound_id",
+        "production": false,
+        "response_cols": [
+            "active_BSEP_tcpl_adj"
+        ],
+        "response_transform_type": "normalization",
+        "smiles_col": "base_rdkit_smiles",
+        "weight_transform_type": "balancing"
+    },
+    "training_metrics": [
+        {
+            "input_dataset": {
+                "bucket": "public",
+                "dataset_hash": "9863bda8628ff484fcc58163ff67aa11",
+                "dataset_key": "/home/remote/echun/DILI/training_data/transporter/transporters_pIC50_add_valid.csv",
+                "dataset_metadata": {},
+                "dataset_oid": null,
+                "datastore": false,
+                "external_export_parameters": {
+                    "result_dir": "/mnt/scratch/user/echun/DILI/new_models/BSEP/all_models"
+                },
+                "feature_transform_type": "normalization",
+                "id_col": "compound_id",
+                "production": false,
+                "response_cols": [
+                    "active_BSEP_tcpl_adj"
+                ],
+                "response_transform_type": "normalization",
+                "smiles_col": "base_rdkit_smiles",
+                "weight_transform_type": "balancing"
+            },
+            "label": "best",
+            "metrics_type": "training",
+            "model_uuid": "3db82b47-ee82-4c36-b458-118c980d3d1f",
+            "prediction_results": {
+                "accuracy_score": 0.9991071428571429,
+                "bal_accuracy": 0.9993438320209973,
+                "confusion_matrix": [
+                    [
+                        [
+                            761,
+                            1
+                        ],
+                        [
+                            0,
+                            358
+                        ]
+                    ]
+                ],
+                "cross_entropy": 0.04299736299770814,
+                "invalid_prediction_count": 0,
+                "invalid_prediction_fraction": 0.0,
+                "invalid_prediction_threshold": 0.01,
+                "kappa": 0.9979487029209005,
+                "matthews_cc": 0.9979508025216359,
+                "npv": 1.0,
+                "num_compounds": 1231,
+                "prc_auc_score": 0.9999922192309487,
+                "precision": 0.9972144846796658,
+                "recall_score": 1.0,
+                "roc_auc_score": 0.9999976826679262,
+                "roc_auc_std": 1.1656280863772009e-06,
+                "task_invalid_prediction_counts": [
+                    0
+                ],
+                "task_invalid_prediction_fractions": [
+                    0.0
+                ]
+            },
+            "subset": "train",
+            "time_run": 1789175428.029883
+        },
+        {
+            "input_dataset": {
+                "bucket": "public",
+                "dataset_hash": "9863bda8628ff484fcc58163ff67aa11",
+                "dataset_key": "/home/remote/echun/DILI/training_data/transporter/transporters_pIC50_add_valid.csv",
+                "dataset_metadata": {},
+                "dataset_oid": null,
+                "datastore": false,
+                "external_export_parameters": {
+                    "result_dir": "/mnt/scratch/user/echun/DILI/new_models/BSEP/all_models"
+                },
+                "feature_transform_type": "normalization",
+                "id_col": "compound_id",
+                "production": false,
+                "response_cols": [
+                    "active_BSEP_tcpl_adj"
+                ],
+                "response_transform_type": "normalization",
+                "smiles_col": "base_rdkit_smiles",
+                "weight_transform_type": "balancing"
+            },
+            "label": "best",
+            "metrics_type": "training",
+            "model_uuid": "3db82b47-ee82-4c36-b458-118c980d3d1f",
+            "prediction_results": {
+                "accuracy_score": 0.8205357142857143,
+                "bal_accuracy": 0.7888788691916304,
+                "confusion_matrix": [
+                    [
+                        [
+                            668,
+                            94
+                        ],
+                        [
+                            107,
+                            251
+                        ]
+                    ]
+                ],
+                "cross_entropy": 0.4007465240238733,
+                "invalid_prediction_count": 0,
+                "invalid_prediction_fraction": 0.0,
+                "invalid_prediction_threshold": 0.01,
+                "kappa": 0.5833734315431025,
+                "matthews_cc": 0.5835853368064725,
+                "model_choice_score": 0.7888788691916304,
+                "npv": 0.8619354838709677,
+                "num_compounds": 1231,
+                "prc_auc_score": 0.7909757681047059,
+                "precision": 0.7275362318840579,
+                "recall_score": 0.7011173184357542,
+                "roc_auc_score": 0.8862170672493657,
+                "roc_auc_std": 0.026527442756638816,
+                "task_invalid_prediction_counts": [
+                    0
+                ],
+                "task_invalid_prediction_fractions": [
+                    0.0
+                ]
+            },
+            "subset": "valid",
+            "time_run": 1789175428.0298874
+        },
+        {
+            "input_dataset": {
+                "bucket": "public",
+                "dataset_hash": "9863bda8628ff484fcc58163ff67aa11",
+                "dataset_key": "/home/remote/echun/DILI/training_data/transporter/transporters_pIC50_add_valid.csv",
+                "dataset_metadata": {},
+                "dataset_oid": null,
+                "datastore": false,
+                "external_export_parameters": {
+                    "result_dir": "/mnt/scratch/user/echun/DILI/new_models/BSEP/all_models"
+                },
+                "feature_transform_type": "normalization",
+                "id_col": "compound_id",
+                "production": false,
+                "response_cols": [
+                    "active_BSEP_tcpl_adj"
+                ],
+                "response_transform_type": "normalization",
+                "smiles_col": "base_rdkit_smiles",
+                "weight_transform_type": "balancing"
+            },
+            "label": "best",
+            "metrics_type": "training",
+            "model_uuid": "3db82b47-ee82-4c36-b458-118c980d3d1f",
+            "prediction_results": {
+                "accuracy_score": 0.8306451612903226,
+                "bal_accuracy": 0.8430880713489408,
+                "confusion_matrix": [
+                    [
+                        [
+                            62,
+                            16
+                        ],
+                        [
+                            5,
+                            41
+                        ]
+                    ]
+                ],
+                "cross_entropy": 0.44387064215078526,
+                "invalid_prediction_count": 0,
+                "invalid_prediction_fraction": 0.0,
+                "invalid_prediction_threshold": 0.01,
+                "kappa": 0.6540913921360254,
+                "matthews_cc": 0.6651000832931778,
+                "npv": 0.9253731343283582,
+                "num_compounds": 137,
+                "prc_auc_score": 0.7485730083731661,
+                "precision": 0.7192982456140351,
+                "recall_score": 0.8913043478260869,
+                "roc_auc_score": 0.8823857302118172,
+                "roc_auc_std": 0.0,
+                "task_invalid_prediction_counts": [
+                    0
+                ],
+                "task_invalid_prediction_fractions": [
+                    0.0
+                ]
+            },
+            "subset": "test",
+            "time_run": 1789175428.0298877
+        }
+    ],
+    "transformer_specific": {
+        "imputer_strategy": "mean",
+        "powertransformer_method": "yeo-johnson",
+        "powertransformer_standardize": true,
+        "robustscaler_quartile_range": [
+            25.0,
+            75.0
+        ],
+        "robustscaler_unit_variance": false,
+        "robustscaler_with_centering": true,
+        "robustscaler_with_scaling": true
+    },
+    "xgb_specific": {
+        "xgb_alpha": 0.2415509494091946,
+        "xgb_colsample_bytree": 0.8064777433054876,
+        "xgb_gamma": 0.014922652937218606,
+        "xgb_lambda": 0.8811655047816196,
+        "xgb_learning_rate": 0.010533571200430353,
+        "xgb_max_depth": 6,
+        "xgb_min_child_weight": 1.0,
+        "xgb_n_estimators": 970,
+        "xgb_subsample": 0.5180911892141112
+    }
+}
