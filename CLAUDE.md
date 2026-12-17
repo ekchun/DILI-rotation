@@ -261,14 +261,29 @@ Note that `search_type` is set to `hyperopt` but the code path reached is **Optu
 ## 7. Outputs produced for the paper
 
 ```
-Claude outputs/figures/dili_calls_experimental.png
-Claude outputs/figures/dili_calls_imputed.png
-Claude outputs/code/dili_call_heatmaps.py
-Claude outputs/code/dili_call_heatmaps.ipynb
+Claude outputs/figures/dili_calls_experimental.png      compound-level call heatmap, experimental models
+Claude outputs/figures/dili_calls_imputed.png           compound-level call heatmap, imputed models
+Claude outputs/figures/dili_test_results_biology.png     ch / txptr / ch + txptr on the 435 set, ROC-AUC and PR-AUC
+Claude outputs/figures/dili_test_results_moe.png         moe feature sets on the 435 set, ROC-AUC and PR-AUC
+Claude outputs/figures/dili_prauc_enrichment.png         PR-AUC as fold-enrichment over prevalence
+Claude outputs/figures/upstream_readout_models.png       the 10 readout models, validation metrics
+Claude outputs/code/dili_call_heatmaps.py / .ipynb       builds the two heatmaps
+Claude outputs/code/dili_test_result_bars.py / .ipynb    builds the three 435-set bar figures
+Claude outputs/code/upstream_readout_models.py / .ipynb  builds the readout-model figure
 ```
 
-The script regenerates both figures from the repo's own files and prints the counts behind
-them. It expects to stay in `Claude outputs/code/` (it locates the repo from its own path).
+Every script regenerates its figures from the repo's own files and prints the numbers
+behind them. Each expects to stay in `Claude outputs/code/` (it locates the repo from its
+own path). `dili_test_result_bars.py` and `upstream_readout_models.py` take their metrics
+from `best_models/dili_model_performance.csv`, so those figures cannot drift from the tables.
+
+**`upstream_readout_models.png` reports the `valid` subset, not `test`** — the more stable
+choice given the cell-health test sets hold only 27 compounds. Table 1 reports `test`, so
+the two differ (MRP3 is 0.865 in the figure and 0.693 in the table). Say which subset you
+mean wherever both appear. That figure also marks each readout's **own** PR-AUC baseline,
+because prevalence ranges from 0.092 (MRP3) to 0.325 (BSEP) and a single 0.5 line misreads
+every PR-AUC bar: measured against its own baseline, MRP3 is the strongest readout model
+(5.6×) and BSEP only sixth (2.4×).
 
 ---
 
